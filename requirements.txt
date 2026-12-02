@@ -1,0 +1,6 @@
+gradio==5.38.0
+pandas
+requests
+pytesseract
+pdfplumber
+Pillow
